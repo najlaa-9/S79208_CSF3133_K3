@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <!-- Link external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!--
+        Error Identification (Part 1):
+        Error 1 (Line 8): .banner had "position: static;" instead of "position: relative;", preventing .banner-text from positioning over the banner image.
+        Error 2 (Line 12): .banner-text used "rgb(0, 0, 0)" instead of "rgba(0, 0, 0, 0.5)", making the background opaque instead of semi-transparent.
+        Error 3 (Line 39): document.getElementsByClassName("slides") used the wrong class name ("slides" instead of "slide").
+        Error 4 (Line 45): slides[slideIndex] caused an out-of-bounds error on the last slide; arrays are 0-indexed so it must be slides[slideIndex - 1].
+        Error 5 (Line 46): setTimeout(showSlides(), 3000) invoked showSlides() immediately instead of passing a function reference (setTimeout(showSlides, 3000)).
+        Error 6 (Line 50): document.getElementById("Join") used a capital "J" instead of lowercase "join" to match the button's id.
+        Error 7 (Line 51): "if (progress <= 100)" allowed progress to reach 110%; changed to "if (progress < 100)".
+        Error 8 (Line 53): Missing "%" unit when setting progress bar width ("progress" instead of "progress + '%'").
+        Error 9 (Line 57): document.querySelector("collapsible") missed the class dot selector (".collapsible").
+        Error 10 (Line 60): "if (panel.style.display = 'block')" used single "=" assignment instead of "===" comparison.
+    -->
+
+    <!-- Fixed Side Navigation -->
+    <nav class="side-nav" aria-label="Page Navigation">
+        <a href="#banner-section">Home</a>
+        <a href="#gallery-section">Gallery</a>
+        <a href="#progress-section">Register</a>
+        <a href="#faq-section">FAQ</a>
+    </nav>
+
+    <!-- Main Content Wrapper (offset from side navigation) -->
+    <main class="main-content">
+        <!-- Banner Section with Transparent Overlay Text -->
+        <section id="banner-section" class="banner">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </section>
+
+        <!-- Automatic Slideshow Section -->
+        <section id="gallery-section" class="section-box">
+            <h2>Event Highlights</h2>
+            <div class="slideshow-container">
+                <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+                <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+                <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+            </div>
+        </section>
+
+        <!-- Volunteer Progress Bar Section -->
+        <section id="progress-section" class="section-box">
+            <h2>Volunteer Registration Progress</h2>
+            <p id="progress-text">0%</p>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+            <p id="status-message" class="status-msg"></p>
+            <div class="btn-group">
+                <button type="button" id="join">Join as Volunteer</button>
+                <button type="button" id="reset" class="reset-btn">Reset</button>
+            </div>
+        </section>
+
+        <!-- Collapsible FAQ Section (3 Independent Items) -->
+        <section id="faq-section" class="section-box">
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button" class="collapsible">Who can join?</button>
+            <div class="content">
+                <p>All UMT students are welcome.</p>
+            </div>
+
+            <button type="button" class="collapsible">What should volunteers bring?</button>
+            <div class="content">
+                <p>Please bring a reusable water bottle, sun protection, and comfortable shoes.</p>
+            </div>
+
+            <button type="button" class="collapsible">Are certificates provided?</button>
+            <div class="content">
+                <p>Yes, all registered participants will receive an e-certificate and merit points.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Link external JavaScript file -->
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>

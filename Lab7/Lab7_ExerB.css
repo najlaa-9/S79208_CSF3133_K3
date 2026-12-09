@@ -1,0 +1,303 @@
+/* Smooth scrolling and box sizing */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #222222;
+}
+
+/* Fixed Side Navigation */
+.side-nav {
+    position: fixed;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 170px;
+    background-color: #1e293b;
+    padding: 12px;
+    border-radius: 0 8px 8px 0;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
+}
+
+.side-nav a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #334155;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.side-nav a:last-child {
+    margin-bottom: 0;
+}
+
+.side-nav a:hover {
+    background-color: #ef4444;
+}
+
+/* Offset main content so navigation never covers content */
+.main-content {
+    margin-left: 190px;
+    padding: 20px;
+}
+
+/* 1. Transparent Image Text Banner */
+.banner-container {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.banner-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(15, 23, 42, 0.65);
+    color: #ffffff;
+    padding: 20px 35px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.banner-overlay h1 {
+    margin: 0 0 8px;
+    font-size: 32px;
+}
+
+.banner-overlay p {
+    margin: 0;
+    font-size: 16px;
+}
+
+/* General Content Sections */
+.card-section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card-section h2 {
+    margin-top: 0;
+    color: #1e293b;
+}
+
+/* 3. Coach Profile Card */
+.profile-card {
+    width: 320px;
+    max-width: 100%;
+    margin: 15px auto 0;
+    background-color: #f8fafc;
+    border-radius: 10px;
+    padding: 24px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ef4444;
+}
+
+.profile-name {
+    margin: 14px 0 4px;
+    font-size: 20px;
+    color: #0f172a;
+}
+
+.profile-title {
+    margin: 0 0 10px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ef4444;
+}
+
+.profile-desc {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.social-links {
+    margin: 15px 0;
+}
+
+.social-links a {
+    color: #334155;
+    font-size: 20px;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #ef4444;
+}
+
+.contact-btn {
+    display: inline-block;
+    background-color: #1e293b;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.contact-btn:hover {
+    background-color: #ef4444;
+}
+
+/* 4 & 5. Form on Image & Progress Bar */
+.join-section {
+    position: relative;
+    margin-top: 25px;
+    min-height: 580px;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.join-section .bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.form-wrapper {
+    position: relative;
+    z-index: 2;
+    width: 420px;
+    background-color: rgba(255, 255, 255, 0.94);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* Progress Bar Styling */
+.progress-box {
+    margin-bottom: 18px;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.ready-text {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.progress-track {
+    width: 100%;
+    height: 16px;
+    background-color: #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background-color: #16a34a;
+    transition: width 0.3s ease;
+}
+
+/* Form Elements */
+.form-wrapper h2 {
+    margin: 0 0 15px;
+    text-align: center;
+    color: #0f172a;
+}
+
+.form-wrapper label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.form-wrapper input,
+.form-wrapper select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #ef4444;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #dc2626;
+}
+
+/* Responsive Media Query for Screens Narrower Than 768px */
+@media (max-width: 768px) {
+    .side-nav {
+        width: 110px;
+        padding: 8px;
+    }
+
+    .main-content {
+        margin-left: 120px;
+        padding: 12px;
+    }
+
+    .form-wrapper {
+        width: 90%;
+        padding: 18px;
+    }
+}

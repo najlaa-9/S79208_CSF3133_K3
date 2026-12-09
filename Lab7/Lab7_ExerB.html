@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <!-- Font Awesome for social media icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+    <!-- Fixed Side Navigation -->
+    <nav class="side-nav" aria-label="Main Navigation">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <main class="main-content">
+        <!-- 1. Transparent Image Text Banner -->
+        <header class="banner-container">
+            <img src="fitness-banner.jpg" alt="Students exercising at KampusFit">
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Train Strong, Study Smart, Live Healthy</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="card-section">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit is UMT's student-led fitness and wellness community. Whether you are a beginner
+                looking to build stamina or an athlete training for varsity competitions, our weekly group
+                workouts, strength workshops, and outdoor runs keep you motivated all semester long.
+            </p>
+        </section>
+
+        <!-- 3. Coach Section with Profile Card -->
+        <section id="coach" class="card-section">
+            <h2>Meet the Coach</h2>
+            <div class="profile-card">
+                <img src="coach.jpg" alt="Coach Daniel Hakim" class="profile-image">
+                <h3 class="profile-name">Daniel Hakim</h3>
+                <p class="profile-title">Head Strength & Conditioning Coach</p>
+                <p class="profile-desc">
+                    Certified fitness trainer with 6 years of experience coaching university athletes
+                    in functional fitness, HIIT, and injury prevention.
+                </p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+                </div>
+                <a href="#join" class="contact-btn">Contact</a>
+            </div>
+        </section>
+
+        <!-- 4 & 5. Join Section: Progress Bar + Form on Image -->
+        <section id="join" class="join-section">
+            <img src="gym-bg.jpg" alt="KampusFit gym equipment background" class="bg-image">
+
+            <div class="form-wrapper">
+                <!-- Progress Bar Above the Form -->
+                <div class="progress-box">
+                    <div class="progress-header">
+                        <span>Form Completion: <strong id="progress-percent">0%</strong></span>
+                        <span id="ready-msg" class="ready-text"></span>
+                    </div>
+                    <div class="progress-track">
+                        <div id="form-progress-bar" class="progress-fill"></div>
+                    </div>
+                </div>
+
+                <!-- Sign-up Form -->
+                <form id="membership-form" action="#" method="post">
+                    <h2>Join KampusFit</h2>
+
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" class="tracked-field" placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" class="tracked-field" placeholder="Enter your email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" class="tracked-field" placeholder="e.g. 012-3456789" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" class="tracked-field" required>
+                        <option value="">-- Select an Activity --</option>
+                        <option value="hiit">HIIT & Cardio</option>
+                        <option value="strength">Strength Training</option>
+                        <option value="running">Campus Running Club</option>
+                        <option value="yoga">Yoga & Mobility</option>
+                    </select>
+
+                    <button type="submit" class="submit-btn">Sign Up Now</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- External JavaScript -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
